@@ -5,12 +5,12 @@
 **Decision:** ship with **no auth**. The mirror is a public, read-only,
 cacheable static catalog. Abuse control is *cost* control (edge cache + rate
 limit), not identity.
-**Live mirror:** `https://skills.aish.sh`
+**Planned public endpoint:** `https://skills.aish.sh` ([rollout checklist](../../tools/skill-mirror/infra/rollout.md))
 **Hosting (ratified 2026-09-30):** **AWS S3 + CloudFront** — S3 is the object
 store for `index.json` and the `{owner}/{name}/raw` objects, CloudFront is the
 edge/cache in front of it. The alternative (Cloudflare R2 + Worker) was
 considered and not taken; the rest of this document's "R2 / Worker" wording is
-historical and the AWS pair is the shipped choice.
+historical and AWS is the approved hosting choice.
 **Client guidance:** `vercel_challenge_message()` names this host in a
 paste-ready `export` line (TASK-701). That is a message change only — see §6.
 
