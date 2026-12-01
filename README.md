@@ -281,7 +281,9 @@ and sometimes answers automated clients with `HTTP 429 +
 x-vercel-mitigated: challenge` instead of a payload. When that happens aish
 prints actionable guidance — fetching a skill straight from GitHub is never
 challenged, so that path is listed first — and one of the options is the public
-**aish skill mirror**:
+**aish skill mirror**. The hosted mirror is pending rollout. Use the
+[rollout checklist](tools/skill-mirror/infra/rollout.md) to verify readiness,
+or set the override to a deployed self-hosted mirror.
 
 ```bash
 export AISH_SKILL_REGISTRY=https://skills.aish.sh
